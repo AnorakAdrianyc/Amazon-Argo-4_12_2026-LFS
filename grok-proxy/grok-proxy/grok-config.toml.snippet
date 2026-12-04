@@ -1,0 +1,10 @@
+# Paste into ~/.grok/config.toml.
+# The model id must be one of the ids returned by GET http://localhost:8000/v1/models.
+# "grok-proxy" is the router alias. The proxy then picks Ollama or Ergo.
+
+model = "grok-proxy"
+
+[provider]
+kind = "openai"
+base_url = "http://localhost:8000/v1"
+api_key = "local-proxy-no-upstream-key"

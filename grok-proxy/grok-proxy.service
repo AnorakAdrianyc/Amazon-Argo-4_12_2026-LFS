@@ -1,0 +1,16 @@
+[Unit]
+Description=Grok Proxy OpenAI-compatible router (local Ollama and Amazon Ergo)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/grok-proxy
+# Leading dash: missing file is not fatal. Point this at your real .env.
+EnvironmentFile=-%h/grok-proxy/.env
+ExecStart=%h/grok-proxy/start.sh
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

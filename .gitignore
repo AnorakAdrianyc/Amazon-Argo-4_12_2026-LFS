@@ -1,0 +1,8 @@
+node_modules/
+dist/
+Ergo/
+*.zip
+.env
+.env.*
+__pycache__/
+*.pyc
